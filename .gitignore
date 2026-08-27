@@ -1,0 +1,9 @@
+# Exclude sensitive credentials (safety)
+*.env
+.env
+oauth_creds*.json
+*.secret
+*.db
+*.json
+*.pyc
+__pycache__/
